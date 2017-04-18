@@ -1,3 +1,3 @@
 # Welcome to the ElectricityMod wiki!
 ## Machines
-* [Blast Furnace]
+* [[Blast Furnace]]
